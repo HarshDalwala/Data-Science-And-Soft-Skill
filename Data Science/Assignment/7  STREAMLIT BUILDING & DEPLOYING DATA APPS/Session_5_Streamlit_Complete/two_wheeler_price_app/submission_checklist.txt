@@ -1,2 +1,0 @@
-Completed: dataset generation, model training, prediction tests, Python syntax checks.
-Pending: browser execution, missing-model UI test, invalid-mileage UI test, GitHub upload.
