@@ -1,5 +1,0 @@
-[ ] Install dependencies and run app.py.
-[ ] Test units_kwh and bill_inr selectors and all block choices.
-[ ] Verify native bar and area charts and Plotly charts.
-[ ] Capture final_dashboard.png from the running app.
-[ ] Push project to public GitHub repository society_dashboard.
