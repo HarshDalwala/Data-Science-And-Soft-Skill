@@ -1,0 +1,5 @@
+PASS: Python syntax
+PASS: 96 rows, 24 months, four blocks
+PASS: unique month/block pairs
+PASS: bill equals units × 7.5
+NOT RUN: Streamlit browser tests (Streamlit unavailable)

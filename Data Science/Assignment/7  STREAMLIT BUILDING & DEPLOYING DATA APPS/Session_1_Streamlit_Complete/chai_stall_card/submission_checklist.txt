@@ -1,0 +1,7 @@
+Session 1 submission checklist
+[ ] Replace Your Name
+[ ] Run hello.py and save hello_running.png
+[ ] Run original menu and save before_edit.png
+[ ] Edit while running and save after_edit.png
+[ ] Push public GitHub repository chai_stall_card
+[ ] Clone and run to verify

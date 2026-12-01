@@ -1,0 +1,5 @@
+Python syntax checks passed.
+Bundled model prediction: INR 110594.93; rounded 110600.
+10th and 90th tree percentiles: INR 97473.14, 120512.94.
+Streamlit installed locally: False.
+Fresh environment and cloud tests pending.

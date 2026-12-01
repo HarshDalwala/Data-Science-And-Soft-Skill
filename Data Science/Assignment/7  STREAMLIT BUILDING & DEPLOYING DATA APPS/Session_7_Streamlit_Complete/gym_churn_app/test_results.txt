@@ -1,0 +1,7 @@
+Precision 0.6578947368421053 Recall 0.6756756756756757 F1 0.6666666666666666
+[[70 13]
+ [12 25]]
+0.9287232304675629 0.025114179600992246
+Both tests passed
+Python syntax and 600 dataset records verified.
+Browser testing pending: Streamlit not installed.

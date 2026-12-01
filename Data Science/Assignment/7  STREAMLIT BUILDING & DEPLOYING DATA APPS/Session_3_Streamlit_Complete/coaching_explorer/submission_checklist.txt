@@ -1,0 +1,6 @@
+Submission checklist
+[ ] Run app
+[ ] Upload coaching_marks.csv and test filters
+[ ] Save good_upload.png
+[ ] Upload wrong_file.csv and save wrong_upload.png
+[ ] Push to GitHub

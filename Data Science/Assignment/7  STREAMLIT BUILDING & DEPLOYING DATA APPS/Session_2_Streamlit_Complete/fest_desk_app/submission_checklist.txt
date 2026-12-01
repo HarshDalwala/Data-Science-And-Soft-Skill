@@ -1,0 +1,4 @@
+Python files and CSV files: included
+Python syntax: checked
+Browser run and three_bookings.png: pending
+Public GitHub upload: pending
