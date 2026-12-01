@@ -1,0 +1,5 @@
+,inertia,inertia,inertia,iterations,iterations,iterations
+,mean,min,max,mean,min,max
+method,,,,,,
+k-means++,38.911572130510805,38.911572130510805,38.911572130510805,2.1,2,3
+random,86.22634592162608,38.911572130510805,203.28925484068836,4.9,2,10
