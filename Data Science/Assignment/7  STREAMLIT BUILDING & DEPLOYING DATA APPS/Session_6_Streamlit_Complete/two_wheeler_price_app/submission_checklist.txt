@@ -1,8 +1,0 @@
-[x] Final app, initial app, dataset, model, training code, requirements and gitignore supplied
-[ ] Create fresh environment, install and retrain
-[ ] Push initial app to GitHub main
-[ ] Deploy free and add actual URL to README
-[ ] Test required prediction
-[ ] Remove dependency, push and capture deploy_error.png
-[ ] Restore dependency, push and verify prediction
-[ ] Push final range update and capture live_update.png
