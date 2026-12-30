@@ -1,0 +1,10 @@
+SECTION C — SUBMISSION CHECKLIST
+[x] Menu-driven project source code.
+[x] Five required menu options.
+[x] Both sample input images.
+[x] Saved outputs for both inputs and CSV reports.
+[x] Python syntax and sample results checked.
+[x] Invalid input and threshold boundary tested.
+[ ] Run the real GUI-enabled program on your computer.
+[ ] Use suitable personal food images if required.
+[ ] Take authentic output screenshots for the assessment.

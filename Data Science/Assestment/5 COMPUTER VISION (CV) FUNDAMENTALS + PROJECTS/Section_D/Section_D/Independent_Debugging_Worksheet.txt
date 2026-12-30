@@ -1,0 +1,19 @@
+Complete this part independently, without AI, as required on pages 5–6.
+
+1. Run ai_original.py on two different food photos: high texture and low texture.
+   Record the actual filenames, counts and observations:
+   High-texture file: __________________  Count: __________________
+   Low-texture file: ___________________  Count: __________________
+   Observations: _________________________________________________
+
+2. Find at least one limitation, bug or improvement yourself and copy ai_original.py to ai_corrected.py before editing.
+   Keep ai_original.py unchanged. Retest your corrected code with both images.
+   Record what happened before and after: _________________________
+
+3. Write your own 3–4 line explanation:
+   ______________________________________________________________
+   ______________________________________________________________
+   ______________________________________________________________
+   ______________________________________________________________
+
+Required submission: AI_Prompt_Record.txt, ai_original.py, your own ai_corrected.py, and your own 3–4 line note.

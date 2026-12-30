@@ -1,0 +1,6 @@
+food_biryani.jpg and food_packaging.jpg: synthetic illustrations generated for this
+assessment's sample-mode computer-vision tests. Not real photographs.
+make_sample_inputs.py reproduces those two samples; it overwrites them.
+sample_face.jpg: local Matplotlib sample_data/grace_hopper.jpg portrait.
+Used only for offline face-region detection. No claim about identity or employment.
+The actual Task 4 input is your own webcam feed.

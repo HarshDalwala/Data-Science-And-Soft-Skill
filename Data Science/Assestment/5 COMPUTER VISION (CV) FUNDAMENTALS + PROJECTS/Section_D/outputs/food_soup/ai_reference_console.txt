@@ -1,0 +1,3 @@
+AI REFERENCE RUN — not an independent student test.
+Input: food_soup.jpg
+Total edge pixels: 1741; saved filename: ai_edge_output.jpg

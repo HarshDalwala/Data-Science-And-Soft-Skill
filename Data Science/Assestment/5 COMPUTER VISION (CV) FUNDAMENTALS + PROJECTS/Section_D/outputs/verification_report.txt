@@ -1,0 +1,5 @@
+PASS: original AI source matches previous delivery byte for byte.
+PASS: both AI reference runs produced 300x300 edge maps and 300x600 previews.
+PASS: Python syntax checked.
+NOT TESTED: desktop-window display.
+PENDING: student-independent testing, correction and explanation.

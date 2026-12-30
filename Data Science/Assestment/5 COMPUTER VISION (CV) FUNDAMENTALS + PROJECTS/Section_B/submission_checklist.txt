@@ -1,0 +1,11 @@
+SECTION B — SUBMISSION CHECKLIST
+[x] All four Python tasks supplied.
+[x] Input samples supplied.
+[x] Image outputs, results CSV and console logs supplied.
+[x] Static face-detection demonstration passed.
+[x] Simulated webcam keypress test passed.
+[ ] Replace sample food and packaging images with your own suitable photos.
+[ ] Run Task 1–3 and take authentic output screenshots.
+[ ] Run Task 4 using your own webcam, press s to save agent_snapshot.jpg.
+[ ] Capture Task 4 screenshot and quit with q.
+[ ] Submit source files and actual output screenshots as required.

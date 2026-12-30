@@ -1,0 +1,50 @@
+
+FOOD DELIVERY IMAGE QUALITY INSPECTOR
+1. Load & inspect image
+2. Resize and analyse colour channels
+3. Apply transformation pipeline
+4. Run edge-based quality scan
+5. Exit
+
+Select 1–5: Image path [Enter for food_biryani.jpg]: Height: 650 | Width: 900 | Channels: 3
+Saved: food_soup_gray.jpg
+
+FOOD DELIVERY IMAGE QUALITY INSPECTOR
+1. Load & inspect image
+2. Resize and analyse colour channels
+3. Apply transformation pipeline
+4. Run edge-based quality scan
+5. Exit
+
+Select 1–5: Blue average intensity: 113.52
+Green average intensity: 150.99
+Red average intensity: 185.34
+Dominant mean channel: Red
+
+FOOD DELIVERY IMAGE QUALITY INSPECTOR
+1. Load & inspect image
+2. Resize and analyse colour channels
+3. Apply transformation pipeline
+4. Run edge-based quality scan
+5. Exit
+
+Select 1–5: Rotation angle in degrees: Rotation: 30 degrees | Crop: 663 × 608 pixels
+
+FOOD DELIVERY IMAGE QUALITY INSPECTOR
+1. Load & inspect image
+2. Resize and analyse colour channels
+3. Apply transformation pipeline
+4. Run edge-based quality scan
+5. Exit
+
+Select 1–5: Total edge pixels: 4468
+Quality verdict: Low texture (may need re-shoot)
+
+FOOD DELIVERY IMAGE QUALITY INSPECTOR
+1. Load & inspect image
+2. Resize and analyse colour channels
+3. Apply transformation pipeline
+4. Run edge-based quality scan
+5. Exit
+
+Select 1–5: Exiting inspector.

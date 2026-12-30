@@ -1,0 +1,3 @@
+AI REFERENCE RUN — not an independent student test.
+Input: food_biryani.jpg
+Total edge pixels: 9773; saved filename: ai_edge_output.jpg

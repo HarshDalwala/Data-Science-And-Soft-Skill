@@ -1,0 +1,5 @@
+Section B — Task 1
+Height: 650 pixels
+Width: 900 pixels
+Colour channels: 3
+Saved: grayscale_food.jpg

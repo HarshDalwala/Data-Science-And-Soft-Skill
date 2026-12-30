@@ -1,0 +1,3 @@
+Section B — Task 3
+Rotated shape: (650, 900, 3); crop shape: (325, 450, 3)
+Edge pixels: 11673; saved label_edges.jpg

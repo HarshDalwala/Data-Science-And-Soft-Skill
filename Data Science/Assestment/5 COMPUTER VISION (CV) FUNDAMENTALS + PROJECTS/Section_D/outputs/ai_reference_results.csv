@@ -1,0 +1,3 @@
+input_filename,edge_pixels,output_width,output_height,provenance
+food_biryani.jpg,9773,300,300,AI reference run on synthetic image
+food_soup.jpg,1741,300,300,AI reference run on synthetic image

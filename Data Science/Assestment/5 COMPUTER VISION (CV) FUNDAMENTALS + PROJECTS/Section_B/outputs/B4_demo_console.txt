@@ -1,0 +1,3 @@
+Section B — Task 4 | OFFLINE DEMO (not a webcam capture)
+Faces detected: 1
+Saved: face_demo_detected.jpg

@@ -1,0 +1,11 @@
+SECTION D — SUBMISSION CHECKLIST
+[x] Exact assessment prompt supplied to AI recorded.
+[x] Original AI Python script supplied.
+[x] Two sample input images supplied.
+[x] AI reference edge maps, side-by-side previews and console logs supplied.
+[x] Original AI processing run verified.
+[ ] Independently test two different suitable food images in the original program.
+[ ] Record your own observations and discover a bug, limitation or improvement.
+[ ] Copy original source to ai_corrected.py and make your own correction.
+[ ] Retest corrected code on both images.
+[ ] Write your own 3–4 line note and capture actual screenshots.

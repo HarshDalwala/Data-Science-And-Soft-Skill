@@ -1,0 +1,10 @@
+PASS: all Python scripts parse
+PASS: food_biryani — all outputs, 45542 edge pixels, High texture (good detail)
+PASS: food_soup — all outputs, 4468 edge pixels, Low texture (may need re-shoot)
+Total edge pixels: 5000
+Quality verdict: Low texture (may need re-shoot)
+Total edge pixels: 5001
+Quality verdict: High texture (good detail)
+PASS: quality threshold is strictly greater than 5000
+PASS: invalid choice, missing file, invalid angle and menu exit
+NOT TESTED: desktop display windows; physical screenshots must be taken locally.

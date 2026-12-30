@@ -1,0 +1,11 @@
+task,metric,value,unit,input
+B1,height,650,pixels,food_biryani.jpg
+B1,width,900,pixels,food_biryani.jpg
+B1,channels,3,count,food_biryani.jpg
+B2,resized_height,256,pixels,food_biryani.jpg
+B2,resized_width,256,pixels,food_biryani.jpg
+B2,mean_blue,121.81,intensity,food_biryani.jpg
+B2,mean_green,157.81,intensity,food_biryani.jpg
+B2,mean_red,187.14,intensity,food_biryani.jpg
+B3,edge_pixels,11673,pixels,food_packaging.jpg
+B4,offline_faces_detected,1,count,sample_face.jpg

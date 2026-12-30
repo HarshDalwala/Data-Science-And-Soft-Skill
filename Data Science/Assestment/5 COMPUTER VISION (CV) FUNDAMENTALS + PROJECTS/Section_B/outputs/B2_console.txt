@@ -1,0 +1,6 @@
+Section B — Task 2
+Resized dimensions: 256 × 256 pixels
+Blue channel average: 121.81
+Green channel average: 157.81
+Red channel average: 187.14
+Red has the highest average intensity, suggesting a red-weighted overall image colour (including background and lighting).

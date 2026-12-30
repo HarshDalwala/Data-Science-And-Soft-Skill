@@ -1,0 +1,12 @@
+Source: User-uploaded assessment, M10-A1, Section D, Step 1 (page 5).
+The assessment's exact instructions supplied to the AI for the original example are:
+
+Use an AI tool of your choice (ChatGPT, Claude, GitHub Copilot, etc.) to help you write a Python + OpenCV program that:
+
+Reads a food-item image from disk and applies a full processing pipeline: resize to 300×300, convert to grayscale, apply Gaussian blur (kernel 5×5), and run Canny edge detection.
+Counts and prints the total number of edge pixels detected in the processed image using cv2.countNonZero().
+Displays the original colour image and the final edge map side-by-side in a single named window using cv2.hconcat() or NumPy concatenation.
+Saves the edge map to disk as ai_edge_output.jpg and prints a confirmation message that includes the total edge pixel count and the saved filename.
+
+AI used: ChatGPT.
+ai_original.py is the AI's original example. No independent student testing or correction is claimed.

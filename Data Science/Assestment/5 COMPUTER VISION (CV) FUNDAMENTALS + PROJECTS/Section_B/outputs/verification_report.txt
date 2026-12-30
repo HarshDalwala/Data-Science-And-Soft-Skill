@@ -1,0 +1,10 @@
+PASS: missing image validation
+PASS: grayscale dimensions, resize, channel shapes and means
+PASS: bound rotation, quadrant crop, flip and label edges
+PASS: Haar cascade loads and runs on a blank test image
+PASS: actual Haar cascade detects 1 face(s) on the bundled offline sample
+Section B — Task 4 | Press s to save, q to quit.
+Saved: agent_snapshot.jpg
+PASS: simulated camera loop, annotations, s snapshot and q cleanup
+NOT TESTED: physical webcam and desktop image windows.
+PASS: all Python scripts parse; B1 missing-file command exited gracefully.
