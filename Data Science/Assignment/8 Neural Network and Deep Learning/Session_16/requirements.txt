@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+jupyter
+tensorflow
+keras-tuner
+joblib
+h5py

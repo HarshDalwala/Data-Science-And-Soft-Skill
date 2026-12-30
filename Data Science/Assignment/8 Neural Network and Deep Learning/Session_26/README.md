@@ -1,0 +1,2 @@
+# Session 26
+Open flights_lstm.ipynb and Restart & Run All. Install requirements first. The bundled CSV contains the canonical AirPassengers series distributed by seaborn as flights; it permits offline execution. Executed with Keras 3 and PyTorch backend because TensorFlow was unavailable. TensorFlow is selected automatically if installed (unless KERAS_BACKEND is already set). Test targets are months 109–144, validation targets 97–108. Absolute residuals use original observed history and population standard deviation.
