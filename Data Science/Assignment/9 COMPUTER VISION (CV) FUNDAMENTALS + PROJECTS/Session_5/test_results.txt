@@ -1,0 +1,12 @@
+Frame 00: 1 faces
+Frame 01: 1 faces
+Frame 02: 1 faces
+Frame 03: 1 faces
+Frame 04: 1 faces
+Frame 05: 1 faces
+Frame 06: 1 faces
+Frame 07: 1 faces
+Frame 08: 1 faces
+Frame 09: 1 faces
+Motion frames: 111
+Input and output frame counts: 150 150
