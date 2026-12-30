@@ -1,0 +1,12 @@
+{
+  "hidden_1": "leaky_relu",
+  "hidden_2": "leaky_relu",
+  "output": "softmax",
+  "hidden_1_zero_pct": 88.125,
+  "hidden_2_zero_pct": 57.111111111111114,
+  "forward_pass_activations": [
+    "leaky_relu",
+    "gelu",
+    "softmax"
+  ]
+}

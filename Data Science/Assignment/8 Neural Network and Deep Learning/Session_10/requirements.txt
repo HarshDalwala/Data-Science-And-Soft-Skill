@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+keras>=3
+torch
+jupyter
+# Optional: tensorflow

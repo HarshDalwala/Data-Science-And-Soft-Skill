@@ -1,0 +1,1 @@
+Open the notebook and Restart & Run All. Install requirements first. TensorFlow was unavailable during preparation; the executed fallback uses PyTorch (Session 9) or Keras 3 with PyTorch backend (Session 10). TensorFlow path remains available but unverified.
