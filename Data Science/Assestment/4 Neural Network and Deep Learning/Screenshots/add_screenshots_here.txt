@@ -1,0 +1,10 @@
+Add your screenshots here:
+B1_dashboard
+B2_prediction
+B3_training_output
+B3_accuracy_graph
+B4_demand
+C_home
+C_data_explorer
+C_predictor
+C_model_info
